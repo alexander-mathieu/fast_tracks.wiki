@@ -1,1 +1,1 @@
-Welcome to the fast_tracks wiki!
+Welcome to the FastTracks wiki!
