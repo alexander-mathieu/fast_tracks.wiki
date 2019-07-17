@@ -45,7 +45,7 @@ Billy wants to do maps.
 
 **Workflow Expectations (Git workflow/tools/code review/reviewing pull requests/debugging and problem-solving techniques):**
 
-Master branch will be locked. Intially 2 people will need to review PRs in order for them to be pulled in. We'll use GitHub Projects for task management, and the expectation is to move your own tickets. HoundCI and CircleCI will be used to monitor code quality. Google Docs will be used to take meeting notes.
+Master branch will be locked. Initially 2 people will need to review PRs in order for them to be pulled in. We'll use GitHub Projects for task management, and the expectation is to move your own tickets. HoundCI and CircleCI will be used to monitor code quality. Google Docs will be used to take meeting notes.
 
 **Expectations for giving and receiving feedback:**
 
